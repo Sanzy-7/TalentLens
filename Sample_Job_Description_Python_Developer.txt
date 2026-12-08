@@ -1,0 +1,28 @@
+PYTHON DEVELOPER — ENTRY LEVEL
+
+Role: Junior Python Developer
+Experience: 1 year (internship or project experience is welcome)
+
+Job summary:
+We are looking for an entry-level Python Developer to help build, test and maintain simple web applications and APIs. The selected candidate will work with the development team, solve problems and communicate progress clearly.
+
+Required skills:
+- Python programming
+- SQL and database basics
+- Flask
+- REST API development
+- Git and version control
+- HTML, CSS and JavaScript
+- Communication
+- Problem solving
+
+Responsibilities:
+- Develop and maintain small Python applications.
+- Build and test REST APIs using Flask.
+- Work with SQL databases.
+- Use Git to manage code changes.
+- Work with HTML, CSS and JavaScript when building web interfaces.
+- Debug issues, solve problems and communicate with the team.
+
+Note:
+This is a fictional job description created only to test the TalentLens demo. The requirements are illustrative.

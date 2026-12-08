@@ -1,0 +1,52 @@
+RIYA SHARMA
+Junior Python Developer
+
+Email: riya.sharma@example.com
+Phone: +91 90000 12345
+Location: Siliguri, West Bengal
+
+PROFESSIONAL SUMMARY
+Entry-level Python Developer with 1 year of internship and project experience. Interested in developing web applications, building REST APIs and solving practical software problems. Good communication and teamwork skills.
+
+TECHNICAL SKILLS
+- Python programming
+- SQL and database basics
+- Flask
+- REST API development
+- Git and version control
+- HTML
+- CSS
+- JavaScript
+- Communication
+- Problem solving
+
+PROJECT EXPERIENCE
+
+Student Task Manager — Python Developer
+- Developed a small web application using Python and Flask.
+- Built REST API endpoints to create, update and view tasks.
+- Used SQL to store and retrieve application data.
+- Created simple web pages using HTML, CSS and JavaScript.
+- Used Git for version control and tracking code changes.
+- Tested features, debugged issues and solved problems during development.
+- Communicated progress and collaborated with two student teammates.
+
+INTERNSHIP EXPERIENCE
+
+Python Development Intern
+ABC Software Studio (Fictional) | 6 months
+- Practised Python programming and SQL database operations.
+- Assisted with Flask application development and REST API testing.
+- Used Git to manage code changes.
+- Improved communication and problem-solving through team tasks.
+
+EDUCATION
+Diploma / B.Tech in Computer Science — In progress
+Example Institute (Fictional)
+
+ADDITIONAL INFORMATION
+- Interested in Python development and web application development.
+- Comfortable learning new tools and working in a team.
+
+Note:
+This is a fictional sample resume created only to test the TalentLens demo. All contact and organisation details are placeholders.

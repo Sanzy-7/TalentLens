@@ -1,0 +1,10 @@
+HOW TO TEST TALENTLENS
+
+1. Open the TalentLens website.
+2. Copy all the text from Sample_Job_Description_Python_Developer.txt into the Job description box.
+3. Upload Sample_Resume_Riya_Sharma.txt using the resume upload area.
+4. Click Analyse candidates.
+5. Click Inspect evidence on the result card.
+6. Confirm that the matching skills are shown and that the evidence lines come from the sample resume.
+
+This is a fictional test pair. The score is a simple keyword/synonym alignment estimate, not an AI judgement or hiring recommendation.
